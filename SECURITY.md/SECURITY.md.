@@ -1,0 +1,24 @@
+Security Policy
+
+Reporting a Vulnerability
+
+If you discover a security vulnerability in this repository, please report it responsibly.
+
+Do not publish sensitive vulnerability details in a public issue.
+
+Please use GitHub's private vulnerability reporting feature if it is enabled for this repository.
+
+If private reporting is unavailable, contact the repository maintainer through their GitHub profile.
+
+Scope
+
+This repository contains documentation and reusable templates. It does not provide a hosted application or process customer data.
+
+Security Best Practices
+
+- Never commit passwords, API keys, or access tokens.
+- Do not include personal or confidential information in examples.
+- Review third-party links and references before using them.
+- Keep documentation and dependencies up to date.
+
+Thank you for helping keep this project safe.
