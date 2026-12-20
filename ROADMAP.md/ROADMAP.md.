@@ -1,0 +1,33 @@
+Project Roadmap
+
+This roadmap describes planned improvements for the AI Compliance Starter Kit. It is a proposal, not a commitment or a statement that these features are already available.
+
+Current version
+
+- Initial repository structure.
+- Reusable AI compliance questionnaire templates.
+- Basic AI compliance checklist.
+
+Planned improvements
+
+Documentation
+
+- [ ] Improve the AI Acceptable Use Policy template.
+- [ ] Expand the AI Feature Risk Assessment template.
+- [ ] Add practical examples for small SaaS teams.
+
+Regulatory references
+
+- [ ] Improve references to the EU AI Act.
+- [ ] Add links to relevant official regulatory guidance.
+- [ ] Review sector-specific compliance considerations.
+
+Community
+
+- [ ] Collect feedback from developers and founders.
+- [ ] Improve contribution guidelines.
+- [ ] Review and incorporate community suggestions.
+
+How to contribute
+
+Suggestions and contributions are welcome through GitHub Issues and Pull Requests.
